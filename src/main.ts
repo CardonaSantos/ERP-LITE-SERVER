@@ -6,12 +6,7 @@ async function bootstrap() {
   const app = await NestFactory.create(AppModule);
 
   app.enableCors({
-    origin: [
-      // 'https://sandy.up.railway.app',
-      'https://nova-pos-erp.up.railway.app',
-      'http://localhost:5174',
-      'http://localhost:5173',
-    ],
+    origin: ['https://erp-lite-demo.up.railway.app', 'http://localhost:5173'],
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization'],
